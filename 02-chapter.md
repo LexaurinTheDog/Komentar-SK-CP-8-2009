@@ -28,6 +28,10 @@ Odsek 4 taxatívne vymenúva miesta, kde je otáčanie aj cúvanie absolútne za
 
 **Zastavenie a státie**
 
+**Posúdenie rozhľadu pri cúvaní na čerpacej stanici.** Najvyšší súd pri aplikácii ods. 3 porovnal presvedčenie vodičky, že pri cúvaní nepotrebuje pomoc, so zisteniami znalca o viditeľnosti prekážky. Vodička nezbadala nádobu na vyvýšenom ostrovčeku, hoci prevyšovala spodnú hranu zadného skla. Podľa súdu nesprávne vyhodnotila konkrétne podmienky manévru a bezpečné cúvanie si nezaistila.
+
+*NS SR, rozsudok zo dňa 10. 6. 2014, [1Sžd/16/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=166872), ECLI:SK:NSSR:2014:4012200696.1.*
+
 ### § 23
 
 > (1) Vodič smie zastaviť a stáť len vpravo v smere jazdy v jednom rade a rovnobežne s okrajom cesty, čo najbližšie k okraju cesty a na jednosmernej ceste vpravo i vľavo. Ak nie je ohrozená bezpečnosť a plynulosť cestnej premávky, vodič smie v obci zastaviť a stáť kolmo, prípadne šikmo na okraj cesty alebo zastaviť v druhom rade. Pri státí musí zostať voľný aspoň jeden jazdný pruh široký najmenej 3 m pre každý smer jazdy. Pri zastavení musí zostať voľný aspoň jeden jazdný pruh široký najmenej 3 m pre oba smery jazdy.
